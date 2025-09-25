@@ -1,42 +1,44 @@
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f6f9;
+.body {
   margin: 0;
-  padding: 20px;
-  color: #333;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: lightgrey;
 }
+
 
 h1 {
   text-align: center;
-  color: #2c3e50;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: blueviolet;
+  text-decoration: underline;
 }
 
-.container {
+#character-container {
   display: flex;
-  gap: 20px;
-  max-width: 900px;
-  margin: 20px auto;
+  flex-wrap: wrap;
+  gap: 50px;
+  box-sizing: border-box;
 }
-
-.list-section, .details-section {
-  flex: 1;
-  background: white;
-  padding: 15px;
-  border-radius: 12px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+.card image{
+  border: 10px;
+  box-sizing: border-box;
+  padding: 30px;
+  width: 200px;
 }
-
-#animal-list {
-  list-style: none;
-  padding: 0;
+h3 {
+  color: blue;
+  text-decoration: underline;
 }
-
-#animal-list li {
-  padding: 10px;
+button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  margin: 5px;
+  font-size: 1rem;
   cursor: pointer;
-  border-bottom: 1px solid #ddd;
 }
-
-#animal-list li:hover {
-  background: #eaf4ff;
+button:hover {
+  background-color: red;
 }
